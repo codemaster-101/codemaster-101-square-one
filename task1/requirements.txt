@@ -1,0 +1,10 @@
+python-chess
+xgboost
+numpy
+pandas
+re
+chess
+chess.pgn
+io
+scikit-learn
+lightgbm
